@@ -5,13 +5,13 @@
   <img src="https://komarev.com/ghpvc/?username=emirgasi1&label=Profile%20views&color=0e75b6&style=flat" alt="emirgasi1" />
 </p>
 
-- 🔭 Building **[ForecastFM](https://github.com/emirgasi1/forecast-fm)** (Kotlin, Jetpack Compose, MapLibre, Ktor, PostgreSQL) and **Skimventory** (React Native, Expo Router, TypeScript, Supabase).
-- 🌱 Exploring **Kotlin Multiplatform, Flutter, cloud architecture (AWS / Docker), and mobile UI/UX**.
-- 👯 Open to collaborating on **Android, cross-platform mobile, and open-source dev tools**.
-- 💬 Ask me about **Kotlin, Jetpack Compose, Ktor backends, or shipping student projects on free tiers**.
-- 📫 Email: **emirdeveloper03@gmail.com**
-- 📄 LinkedIn: [linkedin.com/in/emir-gaši-15a4ab344](https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/)
-- ⚡ Fun fact: **My favorite book is *Fahrenheit 451*, ironic for someone who spends all day reading docs on a screen.**
+- Building **[ForecastFM](https://github.com/emirgasi1/forecast-fm)** (Kotlin, Jetpack Compose, MapLibre, Ktor, PostgreSQL) and **Skimventory** (React Native, Expo Router, TypeScript, Supabase).
+- Exploring **Kotlin Multiplatform, Flutter, cloud architecture (AWS / Docker), and mobile UI/UX**.
+- Open to collaborating on **Android, cross-platform mobile, and open-source dev tools**.
+- Ask me about **Kotlin, Jetpack Compose, Ktor backends, or shipping student projects on free tiers**.
+- Email: **emirdeveloper03@gmail.com**
+- LinkedIn: [linkedin.com/in/emir-gaši-15a4ab344](https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/)
+- Fun fact: **My favorite book is *Fahrenheit 451*, ironic for someone who spends all day reading docs on a screen.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -50,7 +50,7 @@
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="20" height="20" align="absmiddle"/> AWS<br/>
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" width="20" height="20" align="absmiddle"/> Ubuntu / Linux<br/>
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="20" height="20" align="absmiddle"/> Git<br/>
-      📊 Mermaid diagrams
+      Mermaid diagrams
     </td>
   </tr>
 </table>
