@@ -5,13 +5,15 @@
   <img src="https://komarev.com/ghpvc/?username=emirgasi1&label=Profile%20views&color=0e75b6&style=flat" alt="emirgasi1" />
 </p>
 
-- Building **[ForecastFM](https://github.com/emirgasi1/forecast-fm)** (Kotlin, Jetpack Compose, MapLibre, Ktor, PostgreSQL) and **Skimventory** (React Native, Expo Router, TypeScript, Supabase).
-- Exploring **Kotlin Multiplatform, Flutter, cloud architecture (AWS / Docker), and mobile UI/UX**.
-- Open to collaborating on **Android, cross-platform mobile, and open-source dev tools**.
-- Ask me about **Kotlin, Jetpack Compose, Ktor backends, or shipping student projects on free tiers**.
-- Email: **emirdeveloper03@gmail.com**
-- LinkedIn: [linkedin.com/in/emir-gaši-15a4ab344](https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/)
-- Fun fact: **My favorite book is *Fahrenheit 451*, ironic for someone who spends all day reading docs on a screen.**
+<p align="left">
+  Building <strong><a href="https://github.com/emirgasi1/forecast-fm">ForecastFM</a></strong> (Kotlin, Jetpack Compose, MapLibre, Ktor, PostgreSQL) and <strong>Skimventory</strong> (React Native, Expo Router, TypeScript, Supabase).<br/>
+  Exploring <strong>Kotlin Multiplatform, Flutter, cloud architecture (AWS / Docker), and mobile UI/UX</strong>.<br/>
+  Open to collaborating on <strong>Android, cross-platform mobile, and open-source dev tools</strong>.<br/>
+  Ask me about <strong>Kotlin, Jetpack Compose, Ktor backends, or shipping student projects on free tiers</strong>.<br/>
+  Email: <strong>emirdeveloper03@gmail.com</strong><br/>
+  LinkedIn: <a href="https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/">linkedin.com/in/emir-gaši-15a4ab344</a><br/>
+  Fun fact: <strong>My favorite book is <em>Fahrenheit 451</em>, ironic for someone who spends all day reading docs on a screen.</strong>
+</p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
