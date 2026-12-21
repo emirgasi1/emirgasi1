@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, I'm Emir</h1>
-<p align="center"><em>Software Engineering student & full-stack mobile/cloud developer from Bosnia and Herzegovina.</em></p>
+<h1 align="left">Hi 👋, I'm Emir</h1>
+<h3 align="left">Software Engineering student &amp; full-stack mobile/cloud developer from Bosnia and Herzegovina.</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=emirgasi1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=emirgasi1&label=Profile%20views&color=0e75b6&style=flat" alt="emirgasi1" />
 </p>
 
 - 🔭 Building **[ForecastFM](https://github.com/emirgasi1/forecast-fm)** (Kotlin, Jetpack Compose, MapLibre, Ktor, PostgreSQL) and **Skimventory** (React Native, Expo Router, TypeScript, Supabase).
@@ -13,11 +13,17 @@
 - 📄 LinkedIn: [linkedin.com/in/emir-gaši-15a4ab344](https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/)
 - ⚡ Fun fact: **My favorite book is *Fahrenheit 451*, ironic for someone who spends all day reading docs on a screen.**
 
-### Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/emir.bdm)
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/emir-ga%C5%A1i-15a4ab344/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/gashi_gavran" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gashi_gavran" height="30" width="40" />
+  </a>
+</p>
 
-### Languages & Tools
+<h3 align="left">Languages and Tools:</h3>
 <table>
   <tr>
     <td valign="top" width="33%">
@@ -49,8 +55,6 @@
   </tr>
 </table>
 
-<br/>
-
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=emirgasi1&show_icons=true&locale=en&hide_border=true" alt="emirgasi1 GitHub stats" />
 </p>
